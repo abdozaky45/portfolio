@@ -3,7 +3,16 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Abdulrahman Mohamed Zaki — Backend Developer. Node.js, NestJS, TypeScript, MongoDB, PostgreSQL, AWS." />
+<meta name="description" content="Abdulrahman Zaki — Senior Backend Engineer based in Cairo. NestJS, TypeScript, PostgreSQL, AWS. Building production systems at scale across logistics, e-commerce, and ERP." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Abdulrahman Zaki — Senior Backend Engineer" />
+<meta property="og:description" content="Senior Backend Engineer based in Cairo. NestJS, Node.js, TypeScript, PostgreSQL, AWS. Building production systems at scale." />
+<meta property="og:url" content="https://abdozaky45.github.io/portfolio/" />
+<meta property="og:image" content="https://abdozaky45.github.io/portfolio/og-cover.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Abdulrahman Zaki — Senior Backend Engineer" />
+<meta name="twitter:description" content="Senior Backend Engineer. NestJS, TypeScript, AWS. 5 live production systems." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23070718'/><text y='72' x='50' text-anchor='middle' font-size='52' font-family='monospace' font-weight='700' fill='%2300d4ff'>A</text></svg>">
 <title>Abdulrahman Mohamed Zaki — Backend Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -624,6 +633,19 @@
     color: var(--text-mute);
   }
   .tl-dates { color: var(--text-dim); }
+  .tl-current {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .tl-current::before {
+    content: '';
+    width: 7px; height: 7px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #22c55e;
+    animation: pulse 2s infinite;
+  }
   .tl-card ul {
     list-style: none;
     margin-top: 14px;
@@ -693,6 +715,7 @@
     color: var(--text-mute);
     font-size: 0.85rem;
   }
+  .project-num.num-orange { color: #FF9D00; }
   .project-name {
     font-family: var(--display);
     font-size: 1.4rem;
@@ -1061,10 +1084,10 @@
   <div class="hero-tag">Available for opportunities</div>
   <h1>Abdulrahman<br/><span class="accent">Mohamed Zaki</span></h1>
   <div class="hero-title">&gt; <span class="typed" id="typed"></span><span class="caret">|</span></div>
-  <p class="bio">Backend developer with <strong style="color:var(--text)">3 years of experience</strong> building and shipping production systems across e-commerce, ERP, and auction platforms. I deliver REST APIs, cloud infrastructure, and real-time services that serve live users in production.</p>
+  <p class="bio">Backend developer with <strong style="color:var(--text)">4 years of experience</strong> building and shipping production systems across e-commerce, ERP, and logistics platforms. I deliver REST APIs, cloud infrastructure, and real-time services that serve live users in production.</p>
   <div class="hero-meta">
     <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Cairo, Egypt</span>
-    <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 3+ Years</span>
+    <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 4+ Years</span>
     <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Open to Remote</span>
   </div>
   <div class="hero-ctas">
@@ -1087,9 +1110,10 @@
     <span class="tk-s">'NestJS'</span>,
     <span class="tk-s">'TypeScript'</span>,
     <span class="tk-s">'MongoDB'</span>,
+    <span class="tk-s">'PostgreSQL'</span>,
     <span class="tk-s">'AWS'</span>
   ],
-  <span class="tk-n">shipped</span>: <span class="tk-n">4</span>,
+  <span class="tk-n">shipped</span>: <span class="tk-n">5</span>,
   <span class="tk-n">status</span>: <span class="tk-s">'building'</span>
 };</pre>
   </div>
@@ -1108,15 +1132,15 @@
     </div>
     <div class="stats reveal-stagger">
       <div class="stat">
-        <div class="stat-num">3+</div>
+        <div class="stat-num">4+</div>
         <div class="stat-label">Years Experience</div>
       </div>
       <div class="stat">
-        <div class="stat-num">4</div>
+        <div class="stat-num">5</div>
         <div class="stat-label">Live Projects</div>
       </div>
       <div class="stat">
-        <div class="stat-num">3</div>
+        <div class="stat-num">4</div>
         <div class="stat-label">Companies</div>
       </div>
     </div>
@@ -1228,9 +1252,29 @@
   <div class="reveal">
     <div class="section-label">// 03. experience</div>
     <h2 class="section-title">Where I've built.</h2>
-    <p class="section-subtitle">Three years across e-commerce, ERP, and freelance backend work.</p>
+    <p class="section-subtitle">Four years across logistics, e-commerce, ERP, and freelance backend work.</p>
   </div>
   <div class="timeline reveal-stagger">
+    <div class="tl-item">
+      <div class="tl-card">
+        <div class="tl-head">
+          <div>
+            <div class="tl-title">Senior Software Engineer</div>
+            <div class="tl-company">Adwar Logistics Services</div>
+          </div>
+          <div class="tl-meta">
+            <div class="tl-dates tl-current">Aug 2026 – Present</div>
+            <div>Full-time · On-site · Cairo</div>
+          </div>
+        </div>
+        <ul>
+          <li>Architecting and building the backend for Space Marketplace, a B2B warehouse and shipping booking platform in Saudi Arabia</li>
+          <li>Designing REST APIs for storage listing, shipping provider management, and real-time availability using NestJS and PostgreSQL</li>
+          <li>Setting up AWS infrastructure (EC2, S3) and CI/CD pipelines via GitHub Actions</li>
+          <li>Collaborating with cross-functional teams across product, frontend, and operations to deliver production features</li>
+        </ul>
+      </div>
+    </div>
     <div class="tl-item">
       <div class="tl-card">
         <div class="tl-head">
@@ -1244,9 +1288,10 @@
           </div>
         </div>
         <ul>
-          <li>Design and implement RESTful APIs and backend services using Node.js and TypeScript</li>
-          <li>Collaborate with cross-functional teams to define requirements, review code, and ship features</li>
-          <li>Enforce best practices in API design, JWT authentication, and error handling</li>
+          <li>Built and shipped backend features for multiple B2C applications including a real-time auction marketplace</li>
+          <li>Implemented RBAC (Role-Based Access Control) with multi-role JWT authentication across app modules</li>
+          <li>Designed real-time bidding logic and notification systems using WebSockets and event-driven patterns</li>
+          <li>Collaborated with product and frontend teams to design APIs and review code in a remote team setup</li>
         </ul>
       </div>
     </div>
@@ -1258,7 +1303,7 @@
             <div class="tl-company">Geek Labs Holdings</div>
           </div>
           <div class="tl-meta">
-            <div class="tl-dates">Sep 2024 – Apr 2025</div>
+            <div class="tl-dates">Sep 2024 – Sep 2025</div>
             <div>Full-time · On-site · Cairo</div>
           </div>
         </div>
@@ -1280,7 +1325,7 @@
           </div>
           <div class="tl-meta">
             <div class="tl-dates">May 2023 – Oct 2023</div>
-            <div>Self-employed · Remote · Cairo</div>
+            <div>Freelance · Remote · Cairo</div>
           </div>
         </div>
         <ul>
@@ -1296,15 +1341,40 @@
   <div class="reveal">
     <div class="section-label">// 04. projects</div>
     <h2 class="section-title">Shipped to production.</h2>
-    <p class="section-subtitle">Four live systems serving real users — not demos, not tutorials.</p>
+    <p class="section-subtitle">Five live systems serving real users — not demos, not tutorials.</p>
   </div>
   <div class="projects-grid reveal-stagger">
 
     <article class="project">
       <div class="project-head">
         <div>
-          <div class="project-num">01 / ERP</div>
-          <h3 class="project-name">ERP Genius AI</h3>
+          <div class="project-num num-orange">01 / Logistics</div>
+          <h3 class="project-name">Space Marketplace</h3>
+          <div class="project-tagline">B2B Logistics Platform</div>
+        </div>
+        <span class="live-badge">LIVE</span>
+      </div>
+      <p class="project-desc">Architected and built the backend for Space Marketplace, a B2B warehouse and shipping booking platform connecting businesses with logistics providers across Saudi Arabia. REST APIs for storage listing, shipping provider management, and real-time availability. CI/CD pipeline via GitHub Actions on AWS EC2 and S3.</p>
+      <div class="project-stack">
+        <span class="tag">Node.js</span>
+        <span class="tag">NestJS</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">TypeORM</span>
+        <span class="tag">AWS EC2</span>
+        <span class="tag">AWS S3</span>
+        <span class="tag">GitHub Actions</span>
+      </div>
+      <div class="project-links">
+        <a href="https://spacemarketplace.net/" target="_blank" rel="noopener noreferrer" class="a-live">↗ Live Site</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <div>
+          <div class="project-num">02 / ERP</div>
+          <h3 class="project-name">MachineGenius</h3>
           <div class="project-tagline">AI-Powered ERP System</div>
         </div>
         <span class="live-badge">LIVE</span>
@@ -1321,35 +1391,6 @@
       </div>
       <div class="project-links">
         <a href="https://machinegenius.io/" target="_blank" rel="noopener noreferrer" class="a-live">↗ Live Site</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="project-head">
-        <div>
-          <div class="project-num">02 / E-Commerce</div>
-          <h3 class="project-name">S&N Store</h3>
-          <div class="project-tagline">Live E-Commerce Production</div>
-        </div>
-        <span class="live-badge">LIVE</span>
-      </div>
-      <p class="project-desc">Full e-commerce backend serving real customers in Egypt. Modular REST APIs for product catalog, categories, variants, orders, and customer management. MongoDB transactions with bulkWrite for multi-document atomicity, AWS S3 media storage with presigned URLs, SNS notifications, and a CI/CD pipeline via GitHub Actions. Resolved a production memory crash under load.</p>
-      <div class="project-stack">
-        <span class="tag">Node.js</span>
-        <span class="tag">TypeScript</span>
-        <span class="tag">Express.js</span>
-        <span class="tag">MongoDB</span>
-        <span class="tag">Redis</span>
-        <span class="tag">BullMQ</span>
-        <span class="tag">AWS EC2</span>
-        <span class="tag">AWS S3</span>
-        <span class="tag">AWS SNS</span>
-        <span class="tag">Elastic Beanstalk</span>
-        <span class="tag">Nodemailer</span>
-        <span class="tag">GitHub Actions</span>
-      </div>
-      <div class="project-links">
-        <a href="https://sn-lingerie.com/" target="_blank" rel="noopener noreferrer" class="a-live">↗ Live Site</a>
       </div>
     </article>
 
@@ -1380,21 +1421,29 @@
     <article class="project">
       <div class="project-head">
         <div>
-          <div class="project-num">04 / Social + AI</div>
-          <h3 class="project-name">Missing Finder</h3>
-          <div class="project-tagline">Social Platform with AI Facial Recognition</div>
+          <div class="project-num">04 / E-Commerce</div>
+          <h3 class="project-name">S&N Store</h3>
+          <div class="project-tagline">Live E-Commerce Production</div>
         </div>
+        <span class="live-badge">LIVE</span>
       </div>
-      <p class="project-desc">A platform to report and track missing persons, with AI-powered facial recognition for case matching. Includes detailed analytics and statistics for reported cases to support real outcomes.</p>
+      <p class="project-desc">Full e-commerce backend serving real customers in Egypt. Modular REST APIs for product catalog, categories, variants, orders, and customer management. MongoDB transactions with bulkWrite for multi-document atomicity, AWS S3 media storage with presigned URLs, SNS notifications, and a CI/CD pipeline via GitHub Actions. Resolved a production memory crash under load.</p>
       <div class="project-stack">
         <span class="tag">Node.js</span>
-        <span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span>
         <span class="tag">Express.js</span>
         <span class="tag">MongoDB</span>
-        <span class="tag">face-api.js</span>
+        <span class="tag">Redis</span>
+        <span class="tag">BullMQ</span>
+        <span class="tag">AWS EC2</span>
+        <span class="tag">AWS S3</span>
+        <span class="tag">AWS SNS</span>
+        <span class="tag">Elastic Beanstalk</span>
+        <span class="tag">Nodemailer</span>
+        <span class="tag">GitHub Actions</span>
       </div>
       <div class="project-links">
-        <a href="https://github.com/abdozaky45/missing-finder" target="_blank" rel="noopener noreferrer" class="a-gh">⌥ GitHub</a>
+        <a href="https://www.sn-lingerie.com/" target="_blank" rel="noopener noreferrer" class="a-live">↗ Live Site</a>
       </div>
     </article>
 
@@ -1521,11 +1570,11 @@
   // Typewriter
   const typedEl = document.getElementById('typed');
   const roles = [
-    'Backend Developer',
-    'Node.js Engineer',
-    'NestJS · TypeScript',
+    'Backend Engineer',
     'API Architect',
-    'AWS · MongoDB · Redis'
+    'NestJS Developer',
+    'Node.js Engineer',
+    'TypeScript Developer'
   ];
   let rIdx = 0, cIdx = 0, deleting = false;
   function type() {
